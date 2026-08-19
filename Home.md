@@ -1,4 +1,4 @@
-# Team SDA18's GitHub Wiki
+# Team 06 CRM GitHub Wiki
 
 ## Our Team
 | Name | Student ID | Unimelb Username | GitHub Username | Email |
@@ -10,23 +10,8 @@
 | Syed Farzad Zarif | 1353483 | szarif | [Zaroof2003](http://github.com/Zaroof2003) | szarif@student.unimelb.edu.au|
 
 # GitHub Project Board
-https://github.com/orgs/SWEN90007-2026/projects/8
 
-## Release Tags
-Part 1A: [SWEN90007_2026_Part1A_SDA18](https://github.com/SWEN90007-2026/SDA18/releases/tag/SWEN90007_2026_Part1A_SDA18)
-
-Part 1B:
-
-Part 2:
-
-Part 3:
 
 ## Wiki Structure
-- [3. Context and Scope](3.-Context-and-Scope)
-- [5. Building Block View](5.-Building-Block-View)
-- [6. Runtime View](6.-Runtime-View)
-- [8. Cross-cutting Concepts](8.-Cross-cutting-Concepts)
-- [9. Architecture Decisions](9.-Architecture-Decisions)
-- [Meeting Minutes](Meeting-Minutes)
-- [GenAI Use](GenAI-Use)
+
 
