@@ -1,13 +1,14 @@
 # Team 06 CRM GitHub Wiki
 
 ## Our Team
-| Name | Student ID | Unimelb Username | GitHub Username | Email |
-|----|----|----|----|----|
-| Xiao Ning (Amelia) Ye | 1270264 | xiaoningy | [amelia-222](https://github.com/amelia-222)| xiaoningy@student.unimelb.edu.au |
-| Paing Hein | 1345062 | heinp | [heinp-28](https://github.com/heinp-28) | paing.hein@student.unimelb.edu.au |
-| Christopher Siang | 1270328 |csiang| [kri5toffer](https://github.com/kri5toffer) | csiang@student.unimelb.edu.au|
-| James Baikie | 1354080 | jrbaikie | [jam2see](https://github.com/jam2see) | jrbaikie@student.unimelb.edu.au |
-| Syed Farzad Zarif | 1353483 | szarif | [Zaroof2003](http://github.com/Zaroof2003) | szarif@student.unimelb.edu.au|
+
+| Name              | Student ID | Unimelb Username | GitHub Username                                                                  | Email                             |
+| ----------------- | ---------- | ---------------- | -------------------------------------------------------------------------------- | --------------------------------- |
+| Rui               | 1707085    | rwu9181          | [ruiiiccheng](#)(http://github.com/ruiiiccheng)                                  | rwu9181@student.unimelb.edu.au    |
+| Tom Chen          | 1668708    | heinp            | [tomchen86](#)(http://github.com/tomchen86)                                      | paing.hein@student.unimelb.edu.au |
+| Jiaqi QIN         | 1706714    | jiaqiqin         | [Iris0720](#) ([http://github.com/Iris0720 ](http://github.com/Zaroof2003))      | jiaqiqin@student.unimelb.edu.au   |
+| matthew wang      | 1696427    | zwang5161        | [mathew-5161](#)([http://github.com/mathew-5161 ](http://github.com/Zaroof2003)) | zwang5161@student.unimelb.edu.au  |
+| Syed Farzad Zarif | 1353483    | szarif           | [Zaroof2003](#)([http://github.com/Zaroof2003 )](http://github.com/Zaroof2003)   | szarif@student.unimelb.edu.au     |
 
 # GitHub Project Board
 
