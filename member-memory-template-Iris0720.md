@@ -14,6 +14,7 @@
 
 ## Current assigned stories
 
+All tasks in repo `ruiiiccheng/SWEN90017`, labeled `documentation`, assigned to Iris0720.
 - 
 
 ## Work completed
