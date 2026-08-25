@@ -18,8 +18,6 @@
 - No stories currently assigned (tasks only, see below)
 
 ## Current assigned tasks
-- [#20 - [Task]: Test Task for workflow](https://github.com/ruiiiccheng/SWEN90017/issues/20)
-
 - [#16 – [Task]: Update skills.md](https://github.com/ruiiiccheng/SWEN90017/issues/16)
 - [#15 – [Task]: Update Team Member / Agent Memory](https://github.com/ruiiiccheng/SWEN90017/issues/15)
 - [#13 – [Task]: Update project charter](https://github.com/ruiiiccheng/SWEN90017/issues/13)
