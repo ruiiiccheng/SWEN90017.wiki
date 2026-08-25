@@ -18,6 +18,7 @@
 - No stories currently assigned (tasks only, see below)
 
 ## Current assigned tasks
+- [#22 - [Task]: Test Task Whatever](https://github.com/ruiiiccheng/SWEN90017/issues/22)
 - [#20 - [Task]: Test Task for workflow](https://github.com/ruiiiccheng/SWEN90017/issues/20)
 
 - [#16 – [Task]: Update skills.md](https://github.com/ruiiiccheng/SWEN90017/issues/16)
